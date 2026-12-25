@@ -1,6 +1,6 @@
 /// The forms-only queue: `/forms` and `/meta/forms-queue`.
 ///
-/// The server module is `field_operation_forms_mobile`; it reuses the bearer
+/// The server module is `field_operation_forms_api`; it reuses the bearer
 /// token and the form endpoints of `field_operation_mobile`, and adds this one
 /// flat list so a form-only crew never has to pick a job first.
 library;
@@ -130,11 +130,11 @@ abstract class FormsQueueApi {
   });
 }
 
-/// The server does not have `field_operation_forms_mobile` installed.
+/// The server does not have `field_operation_forms_api` installed.
 class FormsQueueUnavailable implements Exception {
   const FormsQueueUnavailable();
 
   @override
   String toString() =>
-      'Sunucuda form kuyruğu modülü yok (field_operation_forms_mobile).';
+      'Sunucuda form kuyruğu modülü yok (field_operation_forms_api).';
 }

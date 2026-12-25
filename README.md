@@ -5,7 +5,7 @@ ayrı: bu uygulama iş listesi göstermez, doğrudan kendi form kuyruğunu açar
 
 ## Sunucu tarafı
 
-Gerekli Odoo modülü: [`field_operation_forms_mobile`](https://github.com/tate1192/saha/tree/19.0/field_operation_forms_mobile)
+Gerekli Odoo modülü: [`field_operation_forms_api`](https://github.com/tate1192/saha/tree/19.0/field_operation_forms_api)
 (`saha` reposunda, 19.0). Modül yoksa uygulama "Sunucuda form kuyruğu modülü
 yok" der ve boş liste göstermez — "bugün işin yok" ile karışmasın.
 
