@@ -64,7 +64,7 @@ class _FormsQueueScreenState extends State<FormsQueueScreen> {
       if (!mounted) return;
       setState(() {
         _error =
-            'Sunucuda form kuyruğu modülü yok (field_operation_forms_mobile). '
+            'Sunucuda form kuyruğu modülü yok (field_operation_forms_api). '
             'Odoo tarafında modülü kurun.';
         _loading = false;
       });

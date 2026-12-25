@@ -244,7 +244,7 @@ class AuthController extends ChangeNotifier {
     (session, api) => api.jobDetail(token: session.accessToken, jobId: jobId),
   );
 
-  /// The worker's own form queue (server module `field_operation_forms_mobile`).
+  /// The worker's own form queue (server module `field_operation_forms_api`).
   ///
   /// Throws [FormsQueueUnavailable] when the server does not carry the module:
   /// the screen turns that into "sunucu güncel değil" instead of an empty list,

@@ -11,7 +11,7 @@ Biçim: [sürüm] — tarih — açıklama
 - `saha-mobile-app`'ten taşınan çekirdek: giriş/token yenileme, oturum ve
   kayıtlı giriş saklama, çevrimdışı outbox, form ekranı (şema tabanlı),
   imza pedi, 409 "Benimki / Ofisinki" çakışma çözümü, tema.
-- Sunucu bağımlılığı: `field_operation_forms_mobile` (saha 19.0). Modül yoksa
+- Sunucu bağımlılığı: `field_operation_forms_api` (saha 19.0). Modül yoksa
   ekran "sunucuda modül yok" der, boş liste göstermez.
 - Uygulama kimliği `com.softteknik.saha.forms`, ad **Saha Form**; genel saha
   uygulamasıyla aynı telefonda yan yana kurulabilir.

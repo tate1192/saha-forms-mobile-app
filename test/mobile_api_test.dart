@@ -626,7 +626,7 @@ void main() {
     });
   });
 
-  group('forms queue (field_operation_forms_mobile)', () {
+  group('forms queue (field_operation_forms_api)', () {
     test('asks for my queue and parses the rows', () async {
       late http.Request captured;
       final api = MobileApi(

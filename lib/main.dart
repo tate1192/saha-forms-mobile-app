@@ -34,7 +34,7 @@ void main() async {
 /// The form-only field app: sign in, get today's forms, fill, sign, done.
 ///
 /// Separate from `saha` (jobs) on purpose: these crews never open a job, and
-/// the server side (`field_operation_forms_mobile`) hands them a flat queue.
+/// the server side (`field_operation_forms_api`) hands them a flat queue.
 class SahaFormsApp extends StatefulWidget {
   const SahaFormsApp({super.key, required this.auth, this.theme});
 
